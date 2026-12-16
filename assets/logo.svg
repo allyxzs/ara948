@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="192" height="192" viewBox="0 0 192 192">
+  <rect width="192" height="192" rx="18" fill="#3a2a12"/>
+  <rect x="10" y="10" width="172" height="172" rx="12" fill="none" stroke="#c9a24a" stroke-width="3"/>
+  <!-- favos ao redor -->
+  <g fill="#fbeec0" stroke="#8a5a12" stroke-width="3">
+    <polygon points="96,22 118,35 118,61 96,74 74,61 74,35"/>
+    <polygon points="40,58 58,69 58,91 40,102 22,91 22,69"/>
+    <polygon points="152,58 170,69 170,91 152,102 134,91 134,69"/>
+    <polygon points="40,112 58,123 58,145 40,156 22,145 22,123"/>
+    <polygon points="152,112 170,123 170,145 152,156 134,145 134,123"/>
+  </g>
+  <!-- rainha central -->
+  <polygon points="96,66 128,85 128,123 96,142 64,123 64,85" fill="#f2b33d" stroke="#8a5a12" stroke-width="4"/>
+  <!-- abelha sobre a rainha -->
+  <ellipse cx="96" cy="100" rx="17" ry="12" fill="#f7e3ac" stroke="#3d2a08" stroke-width="2"/>
+  <g stroke="#3d2a08" stroke-width="5">
+    <line x1="88" y1="90" x2="88" y2="110"/>
+    <line x1="98" y1="89" x2="98" y2="111"/>
+    <line x1="108" y1="92" x2="108" y2="108"/>
+  </g>
+  <ellipse cx="92" cy="84" rx="12" ry="7" fill="#ffffff" opacity="0.8" transform="rotate(-24 92 84)"/>
+  <polygon points="113,97 122,100 113,103" fill="#3d2a08"/>
+  <text x="96" y="176" font-family="Georgia,serif" font-size="15" letter-spacing="3" fill="#f7e3ac" text-anchor="middle">ARA 948</text>
+</svg>
