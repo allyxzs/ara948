@@ -1,0 +1,14 @@
+{
+  "clientes": [
+    {"nome": "Celular da Ana", "exemplos": 1200, "alvo": [1.0, -0.5, 0.8, 0.2], "ruido": 0},
+    {"nome": "Celular do Bruno", "exemplos": 800, "alvo": [0.9, -0.4, 0.7, 0.3], "ruido": 0},
+    {"nome": "Tablet da Clara", "exemplos": 2000, "alvo": [1.1, -0.6, 0.9, 0.1], "ruido": 0},
+    {"nome": "Notebook do Diego", "exemplos": 500, "alvo": [0.95, -0.45, 0.75, 0.25], "ruido": 0},
+    {"nome": "Celular da Elisa", "exemplos": 1500, "alvo": [1.05, -0.55, 0.85, 0.15], "ruido": 0},
+    {"nome": "Aparelho do Zangão", "exemplos": 900, "alvo": [1.0, -0.5, 0.8, 0.2], "ruido": 2.5}
+  ],
+  "rodadas": 8,
+  "taxa_aprendizado": 0.5,
+  "pesos_iniciais": [0, 0, 0, 0],
+  "limiar_ruido": 3
+}
